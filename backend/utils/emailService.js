@@ -1,8 +1,12 @@
-const { Resend } = require("resend");
-
-const resend = new Resend(process.env.RESEND_API_KEY);
 
 const sendVerificationEmail = async (email, verificationLink) => {
+    if (!process.env.RESEND_API_KEY) {
+        throw new Error("Email verification is currently disabled. RESEND_API_KEY is not configured.");
+    }
+
+    const { Resend } = require("resend");
+    const resend = new Resend(process.env.RESEND_API_KEY);
+
     const { data, error } = await resend.emails.send({
         from: "SkillSwap <onboarding@resend.dev>",
         to: email,
