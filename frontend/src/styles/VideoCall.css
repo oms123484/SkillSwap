@@ -1,0 +1,153 @@
+
+.video-call-container {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: #17251c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.remote-video-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    max-width: 1200px;
+    background: #243b2d;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.remote-video-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.remote-video-wrapper p {
+    position: absolute;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.local-video-wrapper {
+    position: absolute;
+    right: 45px;
+    bottom: 110px;
+    width: 220px;
+    height: 150px;
+    background: #405746;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.local-video-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+}
+
+.end-call-button {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #d94b4b;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.end-call-button:hover {
+    background: #bd3838;
+}
+
+@media (max-width: 600px) {
+    .video-call-container {
+        padding: 10px;
+    }
+
+    .remote-video-wrapper {
+        border-radius: 10px;
+    }
+
+    .local-video-wrapper {
+        right: 20px;
+        bottom: 100px;
+        width: 125px;
+        height: 100px;
+    }
+
+    .end-call-button {
+        bottom: 25px;
+    }
+}
+
+
+/* Video Call Controls */
+
+.call-controls {
+    position: absolute;
+    bottom: 105px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    z-index: 3;
+}
+
+.call-control-button {
+    padding: 12px 22px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+    background: #315b43;
+    color: #ffffff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.call-control-button:hover {
+    background: #456e54;
+    transform: translateY(-2px);
+}
+
+.call-control-button.active {
+    background: #c46e4e;
+    border-color: #c46e4e;
+}
+
+.call-control-button.active:hover {
+    background: #a9583c;
+}
+
+@media (max-width: 600px) {
+    .call-controls {
+        bottom: 100px;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .call-control-button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+}

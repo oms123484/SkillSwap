@@ -1,0 +1,122 @@
+
+.how-section {
+    background: #F0F1E9;
+    padding: 90px 24px;
+    margin-top: 40px;
+}
+
+.how-heading {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.how-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 45px);
+    color: var(--green);
+    margin: 15px 0;
+}
+
+.how-heading h2 span {
+    color: var(--orange);
+    font-style: italic;
+}
+
+.how-heading p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.steps-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.step-card {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 30px;
+    transition: transform 0.25s;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.step-top > span {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--orange);
+}
+
+.step-icon {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--green-light);
+    color: var(--green);
+}
+
+.step-card h3 {
+    font-size: 21px;
+    color: var(--green);
+    margin-bottom: 13px;
+}
+
+.step-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.how-cta {
+    max-width: 1200px;
+    margin: 45px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.how-cta span {
+    color: var(--green);
+    font-weight: 600;
+}
+
+.how-cta a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: var(--green);
+    color: white;
+    padding: 13px 19px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 750px) {
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .how-cta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

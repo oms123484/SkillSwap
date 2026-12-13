@@ -1,0 +1,143 @@
+
+.home {
+    overflow: hidden;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: auto;
+    padding: 85px 24px 70px;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--green-light);
+    color: var(--green);
+    padding: 9px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 4.5vw, 58px);
+    line-height: 1.13;
+    letter-spacing: -1.5px;
+    color: var(--green);
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 490px;
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.primary-button {
+    background: var(--green);
+    color: white;
+}
+
+.secondary-button {
+    border: 1px solid var(--border);
+    color: var(--green);
+    background: white;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 35px;
+    margin-top: 45px;
+}
+
+.stat-number {
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--green);
+}
+
+.stat-label {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.hero-visual {
+    position: relative;
+}
+
+.hero-image {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 180px 180px 18px 18px;
+}
+
+.floating-card {
+    position: absolute;
+    left: -35px;
+    bottom: 35px;
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+.floating-card strong {
+    color: var(--green);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.floating-card p {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+@media (max-width: 850px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 55px;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .floating-card {
+        left: 10px;
+    }
+}

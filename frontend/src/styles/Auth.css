@@ -1,0 +1,156 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 20px;
+  background: #F8F7F2;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  background: #FFFFFF;
+  padding: 45px;
+  border: 1px solid #E8E8DF;
+  border-radius: 18px;
+}
+
+.auth-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #244C3B;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.auth-logo .logo-icon {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  background: #244C3B;
+  color: white;
+  border-radius: 10px;
+}
+
+.auth-heading {
+  text-align: center;
+  margin: 38px 0 30px;
+}
+
+.auth-label {
+  color: #D58B61;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.auth-heading h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  color: #26352C;
+  margin: 12px 0;
+}
+
+.auth-heading h1 span {
+  color: #D58B61;
+}
+
+.auth-heading p {
+  color: #777F76;
+  font-size: 14px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #26352C;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #E8E8DF;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  background: #FDFDFC;
+}
+
+.form-group input:focus {
+  border-color: #244C3B;
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  background: #244C3B;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.auth-submit:hover {
+  background: #193A2C;
+}
+
+.auth-switch {
+  text-align: center;
+  color: #777F76;
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+.auth-switch a {
+  color: #244C3B;
+  font-weight: 700;
+}
+
+.auth-note {
+  border-top: 1px solid #E8E8DF;
+  margin-top: 30px;
+  padding-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #777F76;
+  font-size: 12px;
+}
+
+.auth-note svg {
+  color: #D58B61;
+}
+
+@media (max-width: 500px) {
+  .auth-card {
+    padding: 30px 22px;
+  }
+
+  .auth-heading h1 {
+    font-size: 29px;
+  }
+}

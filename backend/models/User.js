@@ -2,43 +2,61 @@ const mongoose = require("mongoose");
 
 const userSchema = new mongoose.Schema(
     {
-        name:{
+        name: {
             type: String,
             required: true,
             trim: true,
+            minlength: 2,
+            maxlength: 50,
         },
-        email:{
-            type:String,
-            required:true,
+        email: {
+            type: String,
+            required: true,
             unique: true,
             lowercase: true,
             trim: true,
+            maxlength: 254,
+            match: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
         },
-        password:{
+        password: {
             type: String,
             required: true,
         },
-        bio:{
+        emailVerified: {
+            type: Boolean,
+            default: false,
+        },
+        emailVerificationToken: {
+            type: String,
+            select: false,
+        },
+        emailVerificationExpires: {
+            type: Date,
+            select: false,
+        },
+        bio: {
             type: String,
             default: "",
+            maxlength: 500,
         },
-        location:{
+        location: {
             type: String,
             default: "",
+            maxlength: 100,
         },
-        skillsToTeach:[
+        skillsToTeach: [
             {
                 type: mongoose.Schema.Types.ObjectId,
                 ref: "Skill",
             },
         ],
-        skillsToLearn:[
+        skillsToLearn: [
             {
                 type: mongoose.Schema.Types.ObjectId,
-                ref:"Skill",
+                ref: "Skill",
             },
         ],
     },
-    { timestamps: true}
+    { timestamps: true }
 );
-module.exports = mongoose.model("User",userSchema);
+module.exports = mongoose.model("User", userSchema);

@@ -1,0 +1,138 @@
+
+.my-skills-page {
+  min-height: 100vh;
+  background: #F8F7F2;
+  padding: 40px 7%;
+}
+
+.my-skills-header {
+  text-align: center;
+  margin: 65px auto 45px;
+}
+
+.my-skills-header > span {
+  color: #D58B61;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.my-skills-header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 45px;
+  color: #26352C;
+  margin: 12px 0;
+}
+
+.my-skills-header h1 em {
+  color: #D58B61;
+}
+
+.my-skills-header p {
+  color: #777F76;
+  font-size: 14px;
+}
+
+.add-skill-form {
+  max-width: 850px;
+  margin: 0 auto 45px;
+  display: flex;
+  gap: 12px;
+  background: white;
+  border: 1px solid #E8E8DF;
+  border-radius: 12px;
+  padding: 17px;
+}
+
+.add-skill-form input,
+.add-skill-form select {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #E8E8DF;
+  border-radius: 8px;
+  padding: 13px;
+  font: inherit;
+  outline: none;
+  background: #FDFDFC;
+}
+
+.add-skill-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: none;
+  border-radius: 8px;
+  padding: 0 20px;
+  background: #244C3B;
+  color: white;
+  font-weight: 600;
+}
+
+.my-skills-grid {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.my-skill-section {
+  background: white;
+  border: 1px solid #E8E8DF;
+  border-radius: 13px;
+  padding: 25px;
+}
+
+.my-skill-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Playfair Display", serif;
+  color: #244C3B;
+  font-size: 20px;
+  margin-bottom: 22px;
+}
+
+.my-skill-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #F0F0E9;
+  color: #26352C;
+  font-size: 14px;
+}
+
+.skill-type-label {
+  background: #E6EDE5;
+  color: #244C3B;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.learn-label {
+  background: #F8EAE1;
+  color: #B66E47;
+}
+
+.skills-empty {
+  color: #999F96;
+  font-size: 13px;
+  padding: 12px 0;
+}
+
+@media (max-width: 700px) {
+  .add-skill-form {
+    flex-direction: column;
+  }
+
+  .add-skill-form button {
+    padding: 13px;
+  }
+
+  .my-skills-grid {
+    grid-template-columns: 1fr;
+  }
+}

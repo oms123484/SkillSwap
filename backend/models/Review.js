@@ -31,6 +31,7 @@ const reviewSchema = new mongoose.Schema(
             type: String,
             trim: true,
             default: "",
+            maxlength: [500, "Review comment cannot exceed 500 characters"],
         },
     },
     { timestamps: true }

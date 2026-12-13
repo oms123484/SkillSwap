@@ -1,0 +1,342 @@
+
+.teachers-page {
+  min-height: 100vh;
+  padding: 40px 8%;
+  background: #f8f7f2;
+  color: #263d32;
+}
+
+.teachers-page .back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #365b47;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 55px;
+}
+
+.teachers-header {
+  margin-bottom: 45px;
+}
+
+.teachers-header > span {
+  color: #b87552;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.teachers-header h1 {
+  font-size: clamp(36px, 5vw, 55px);
+  margin: 14px 0;
+}
+
+.teachers-header h1 em {
+  color: #64866d;
+  font-family: Georgia, serif;
+}
+
+.teachers-header p {
+  color: #777e76;
+  font-size: 16px;
+}
+
+.teachers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.teacher-card {
+  background: #fff;
+  border: 1px solid #e8e8df;
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 5px 20px rgba(38, 61, 50, 0.05);
+}
+
+.teacher-card h2 {
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+
+.teacher-card p {
+  color: #777e76;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.teacher-card > span,
+.teacher-skills {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #64866d;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.teacher-skills {
+  flex-wrap: wrap;
+}
+
+.teacher-skills span {
+  background: #edf2ec;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.teacher-action {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #365b47;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.teacher-action:hover {
+  background: #284534;
+}
+
+@media (max-width: 600px) {
+  .teachers-page {
+    padding: 25px 5%;
+  }
+
+  .teachers-page .back-link {
+    margin-bottom: 35px;
+  }
+}
+.teacher-profile-action {
+  width: 100%;
+  padding: 11px;
+  margin-top: 12px;
+  background: transparent;
+  color: #294b3b;
+  border: 1px solid #294b3b;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.teacher-profile-action:hover {
+  background: #e8efe9;
+}.teacher-action {
+  margin-top: 12px;
+}
+
+.teacher-profile-action {
+  margin-bottom: 8px;
+}
+
+/* Exchange Request Form */
+.request-form {
+  max-width: 650px;
+  margin: 0 auto 40px;
+  padding: 35px;
+  background: #fffefa;
+  border: 1px solid #e8e7dc;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(36, 59, 45, 0.08);
+}
+
+.request-form h2 {
+  color: #243b2d;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.request-form > p {
+  color: #788078;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.request-form label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #294b3b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.request-form select,
+.request-form input,
+.request-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dfe4da;
+  border-radius: 9px;
+  background: #fff;
+  color: #263d32;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.request-form select:focus,
+.request-form input:focus,
+.request-form textarea:focus {
+  border-color: #64866d;
+  box-shadow: 0 0 0 3px rgba(100, 134, 109, 0.12);
+}
+
+.request-form input:disabled {
+  background: #f2f4ec;
+  color: #64866d;
+  cursor: not-allowed;
+}
+
+.request-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.request-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.request-form-actions button {
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.request-form-actions button:first-child {
+  background: transparent;
+  color: #526b59;
+  border: 1px solid #dfe4da;
+}
+
+.request-form-actions button:first-child:hover {
+  background: #f2f4ec;
+}
+
+.request-form-actions button:last-child {
+  background: #365b47;
+  color: white;
+  border: 1px solid #365b47;
+}
+
+.request-form-actions button:last-child:hover {
+  background: #284534;
+}
+
+.request-form label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #294b3b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.request-form select,
+.request-form input,
+.request-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dfe4da;
+  border-radius: 9px;
+  background: #fff;
+  color: #263d32;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.request-form select:focus,
+.request-form input:focus,
+.request-form textarea:focus {
+  border-color: #64866d;
+  box-shadow: 0 0 0 3px rgba(100, 134, 109, 0.12);
+}
+
+.request-form input:disabled {
+  background: #f2f4ec;
+  color: #64866d;
+  cursor: not-allowed;
+}
+
+.request-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.request-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.request-form-actions button {
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.request-form-actions button:first-child {
+  background: transparent;
+  color: #526b59;
+  border: 1px solid #dfe4da;
+}
+
+.request-form-actions button:first-child:hover {
+  background: #f2f4ec;
+}
+
+.request-form-actions button:last-child {
+  background: #365b47;
+  color: white;
+  border: 1px solid #365b47;
+}
+
+.request-form-actions button:last-child:hover {
+  background: #284534;
+}
+
+@media (max-width: 600px) {
+  .request-form {
+    padding: 22px;
+    margin-bottom: 30px;
+  }
+
+  .request-form h2 {
+    font-size: 24px;
+  }
+
+  .request-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .request-form-actions button {
+    width: 100%;
+  }
+}
+
+.request-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}

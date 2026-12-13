@@ -1,0 +1,62 @@
+
+.not-found-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: #f8f7f2;
+    color: #243b2d;
+    font-family: "DM Sans", sans-serif;
+    text-align: center;
+}
+
+.not-found-content {
+    max-width: 480px;
+}
+
+.not-found-code {
+    display: block;
+    color: #c4774b;
+    font-family: "Playfair Display", serif;
+    font-size: 100px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.not-found-content h1 {
+    margin: 20px 0 12px;
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+}
+
+.not-found-content p {
+    margin-bottom: 28px;
+    color: #68766b;
+    line-height: 1.6;
+}
+
+.not-found-button {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    background: #243b2d;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.not-found-button:hover {
+    background: #183a2c;
+}
+
+@media (max-width: 480px) {
+    .not-found-code {
+        font-size: 76px;
+    }
+
+    .not-found-content h1 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,149 @@
+
+.matches-page {
+  min-height: 100vh;
+  padding: 40px 7%;
+  background: #f8f7f2;
+  color: #263b32;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Back link */
+.matches-page > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #496b59;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  transition: color 0.2s ease;
+}
+
+.matches-page > a:hover {
+  color: #c47b50;
+}
+
+/* Header */
+.matches-page header {
+  margin-bottom: 40px;
+}
+
+.matches-page header span {
+  color: #b77a54;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.matches-page header h1 {
+  margin: 12px 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 5vw, 48px);
+  color: #263b32;
+}
+
+.matches-page header p {
+  color: #78857c;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Matches grid */
+.matches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 24px;
+}
+
+/* Match card */
+.match-card {
+  background: #fff;
+  border: 1px solid #e8e8df;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 5px 20px rgba(38, 59, 50, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.match-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(38, 59, 50, 0.09);
+}
+
+.match-card h2 {
+  margin: 0 0 10px;
+  color: #263b32;
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+}
+
+.match-card > p {
+  color: #78857c;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.match-card h3 {
+  margin: 24px 0 12px;
+  color: #496b59;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Skill tags */
+.match-card span {
+  display: inline-block;
+  margin: 0 7px 7px 0;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: #eaf0e9;
+  color: #496b59;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Empty / loading states */
+.matches-page main > p {
+  padding: 35px 20px;
+  text-align: center;
+  color: #78857c;
+  background: #fff;
+  border: 1px solid #e8e8df;
+  border-radius: 16px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .matches-page {
+    padding: 25px 5%;
+  }
+
+  .matches-page header {
+    margin-bottom: 28px;
+  }
+
+  .matches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .match-card {
+    padding: 22px;
+  }
+}
+.match-profile-btn {
+  margin-top: 16px;
+  padding: 10px 18px;
+  background: transparent;
+  color: #294b3b;
+  border: 1px solid #294b3b;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.match-profile-btn:hover {
+  background: #e8efe9;
+}

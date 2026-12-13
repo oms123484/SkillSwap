@@ -1,0 +1,412 @@
+
+.schedule-page {
+  min-height: 100vh;
+  padding: 45px 7%;
+  background: #f8f7f2;
+  color: #243b2d;
+  font-family: "DM Sans", sans-serif;
+}
+
+.schedule-page .back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #526b59;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 45px;
+  transition: color 0.2s ease;
+}
+
+.schedule-page .back-link:hover {
+  color: #c4774b;
+}
+
+/* Schedule Header */
+.schedule-header {
+  margin-bottom: 38px;
+}
+
+.schedule-header > span {
+  color: #b87950;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.schedule-header h1 {
+  margin: 12px 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 5vw, 46px);
+  color: #243b2d;
+}
+
+.schedule-header p {
+  color: #788078;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Schedule Form */
+.schedule-content {
+  max-width: 650px;
+}
+
+.schedule-form {
+  background: #fffefa;
+  border: 1px solid #e8e7dc;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 5px 18px rgba(36, 59, 45, 0.05);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  color: #243b2d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #dedfd4;
+  border-radius: 9px;
+  background: #fafaf6;
+  color: #344b3b;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #64866c;
+  box-shadow: 0 0 0 3px rgba(100, 134, 108, 0.12);
+}
+
+.schedule-form button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #315b40;
+  color: #fffefa;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.schedule-form button:hover:not(:disabled) {
+  background: #244832;
+  transform: translateY(-2px);
+}
+
+.schedule-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.schedule-content > p {
+  color: #788078;
+  font-size: 15px;
+  padding: 20px 0;
+}
+
+/* My Sessions Section */
+.my-sessions-section {
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 1px solid #dce3d9;
+}
+
+.my-sessions-section h2 {
+  color: #234b3b;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.my-sessions-section > p {
+  color: #718078;
+  margin-bottom: 24px;
+}
+
+.sessions-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Session Cards */
+.session-card {
+  background: #fffefa;
+  border: 1px solid #e8e7dc;
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 6px 20px rgba(36, 59, 45, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.session-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(36, 59, 45, 0.09);
+}
+
+.session-card h3 {
+  color: #243b2d;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.session-card p {
+  color: #617267;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+/* Session Status */
+.session-status {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 20px;
+  background: #edf3e9;
+  color: #315b40;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin-top: 8px;
+}
+
+.session-status.completed {
+  background: #e5f2e8;
+  color: #287344;
+}
+
+.session-status.cancelled {
+  background: #f8e9e6;
+  color: #a34b3e;
+}
+
+/* Session Action Buttons */
+.session-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.session-actions button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.complete-btn {
+  background: #315b40;
+  color: #fffefa;
+}
+
+.complete-btn:hover {
+  background: #244832;
+  transform: translateY(-2px);
+}
+
+.cancel-btn {
+  background: #f8e9e6;
+  color: #a34b3e;
+}
+
+.cancel-btn:hover {
+  background: #f1d9d4;
+}
+
+.review-btn {
+  background: #edf1e9;
+  color: #315b40;
+}
+
+.review-btn:hover {
+  background: #dfe8dc;
+}
+
+.session-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Review Form */
+.review-form {
+  margin-top: 30px;
+  padding: 30px;
+  background: #fffefa;
+  border: 1px solid #e8e7dc;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(36, 59, 45, 0.06);
+  max-width: 550px;
+}
+
+.review-form h3 {
+  color: #243b2d;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.review-form p {
+  color: #718078;
+  margin-bottom: 20px;
+}
+
+.review-form .form-group {
+  margin-bottom: 18px;
+}
+
+.review-form label {
+  color: #294b3b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce3d9;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.review-form select,
+.review-form textarea {
+  background: #fff;
+  color: #263d32;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.review-form select:focus,
+.review-form textarea:focus {
+  border-color: #64866d;
+  box-shadow: 0 0 0 3px rgba(100, 134, 109, 0.12);
+}
+
+.review-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.review-form button {
+  padding: 12px 20px;
+  margin: 8px 10px 0 0;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.review-form button[type="submit"] {
+  background: #315b40;
+  color: #fffefa;
+}
+
+.review-form button[type="submit"]:hover:not(:disabled) {
+  background: #244832;
+  transform: translateY(-2px);
+}
+
+.review-form button[type="button"] {
+  background: #f2f4ec;
+  color: #315b40;
+}
+
+.review-form button[type="button"]:hover {
+  background: #e5ebdf;
+}
+
+.review-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .schedule-page {
+    padding: 28px 5%;
+  }
+
+  .schedule-page .back-link {
+    margin-bottom: 32px;
+  }
+
+  .schedule-form {
+    padding: 22px;
+  }
+
+  .sessions-list {
+    grid-template-columns: 1fr;
+  }
+
+  .session-card {
+    padding: 22px;
+  }
+
+  .session-actions {
+    flex-direction: column;
+  }
+
+  .session-actions button {
+    width: 100%;
+  }
+
+  .review-form {
+    padding: 22px;
+  }
+
+  .review-form h3 {
+    font-size: 22px;
+  }
+
+  .review-form button {
+    width: 100%;
+    margin: 8px 0 0;
+  }
+}
+.join-session-btn {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #315b43;
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.join-session-btn:hover {
+  background: #243b2d;
+}
